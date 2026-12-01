@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.1
+      hash: ef95e669f9c408d9daef99bc0834ecb3021cd53e
+      body: |
+        Update balena-io/balena-cli from 25.3.0 to 25.3.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.44
+  title: ""
+  date: 2026-12-01T15:46:43.512Z
+- commits:
     - subject: Update dependency balena-io/balena-cli to v25.3.0
       hash: d4030d89faa04d7dfb07ccaa8dd85a2acbd40dfb
       body: |
